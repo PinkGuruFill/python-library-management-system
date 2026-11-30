@@ -48,7 +48,7 @@ Generate detailed reports in PDF or Excel. See which books are overdue, which ge
 
 ### 🔗 Ready to digitize your library?
 
-[![Get System](https://img.shields.io/badge/📚_GET_SYSTEM-00C9FF?style=for-the-badge&logoColor=white)](https://share.google/4JujOU00ZA179AGB3)
+[![Get System](https://img.shields.io/badge/📚_GET_SYSTEM-00C9FF?style=for-the-badge&logoColor=white)](https://share.google/UE8sWAH1X66yp373B)
 
 </div>
 
@@ -81,7 +81,7 @@ The frontend is built with **Tkinter**, Python's standard GUI library. We have h
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-11998E?style=for-the-badge&logoColor=white)](https://share.google/4JujOU00ZA179AGB3)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-11998E?style=for-the-badge&logoColor=white)](https://share.google/UE8sWAH1X66yp373B)
 
 </div>
 
@@ -134,7 +134,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start managing your library today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FF5252?style=for-the-badge&logoColor=white)](https://share.google/4JujOU00ZA179AGB3)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FF5252?style=for-the-badge&logoColor=white)](https://share.google/UE8sWAH1X66yp373B)
 
 <sub>Crafted with precision and ❤️ by the Python Library Management System community</sub>
 
